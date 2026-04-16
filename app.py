@@ -57,7 +57,7 @@ st.sidebar.markdown("*Instructor: Dr. Eric Gerber*")
 if page == "🏠 Project Overview":
 
     st.title("🌱 Predicting Renewable Energy Adoption Across Countries")
-    st.markdown("##### What economic and structural factors drive a country's renewable energy share — and which countries beat or miss expectations?")
+    st.markdown("##### What economic and structural factors drive a country's renewable energy share and which countries exceed or miss expectations?")
     st.markdown("---")
 
     # metrics row
@@ -75,12 +75,12 @@ if page == "🏠 Project Overview":
 
     # research question
     st.markdown("### 🔍 Research Question")
-    st.info("What economic and structural factors determine a country's renewable energy share, and which countries over- or underperform relative to their economic profile?")
+    st.info("What economic and structural factors determine a country's renewable energy share, and which countries over or underperform relative to their economic profile?")
 
     st.markdown("### 📦 Data")
     st.markdown("""
 Our data comes from **Our World in Data — World Energy Consumption**, a panel of 200+ countries from 1900–2022 with 120+ variables.
-For cross-sectional modeling (MLP and Bayesian), we used a **2018 snapshot** — the last clean year with full GDP coverage before COVID distorted energy consumption patterns.
+For cross-sectional modeling (MLP and Bayesian), we used a **2018 snapshot** which was the last clean year with full GDP coverage before COVID distorted energy consumption patterns.
 The target variable is `renewables_share_energy`, ranging from **0.007% to 69.6%** with a mean of **14.4%** across 69 countries.
     """)
 
@@ -115,7 +115,7 @@ The target variable is `renewables_share_energy`, ranging from **0.007% to 69.6%
 
     st.markdown("---")
     st.markdown("### 💡 Key Takeaway")
-    st.success("Fossil fuel dependency — especially gas and coal — is the clearest and most reliable drag on renewable energy adoption. This holds across all three methods. The models explain ~50% of cross-country variation; the rest reflects geography, policy, and historical infrastructure.")
+    st.success("Fossil fuel dependency of gas and coal is the clearest and most reliable drag on renewable energy adoption. This holds across all three methods. The models explain ~50% of cross-country variation; the rest reflects geography, policy, and historical infrastructure.")
 
 
 # ══════════════════════════════════════════════════════════════════════════════
